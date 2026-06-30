@@ -1,0 +1,98 @@
+# CodeAlpha - Disease Prediction Model
+
+## 📌 Project Overview
+This project is developed as part of the **CodeAlpha Machine Learning Internship**.
+
+The Disease Prediction Model predicts the likelihood of a disease based on a patient's symptoms and medical information using Machine Learning algorithms.
+
+## 🎯 Objective
+To develop a machine learning model that predicts diseases accurately from patient symptoms and health-related data.
+
+## 🚀 Features
+- Data preprocessing and cleaning
+- Symptom-based disease prediction
+- Machine Learning classification
+- User-friendly prediction system
+- Model evaluation using Accuracy, Precision, Recall, F1-Score, and ROC-AUC
+
+## 🛠️ Technologies Used
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Scikit-learn
+- Jupyter Notebook / VS Code
+
+## 📂 Dataset
+The dataset contains patient information such as:
+- Symptoms
+- Age
+- Gender
+- Medical History
+- Disease Labels
+
+*(Replace this section with the dataset source or Kaggle link you used.)*
+
+## 🤖 Machine Learning Algorithms
+- Decision Tree
+- Random Forest
+- Logistic Regression
+
+## 📊 Workflow
+1. Load the dataset
+2. Clean and preprocess the data
+3. Encode categorical values
+4. Split the dataset into training and testing sets
+5. Train the machine learning model
+6. Evaluate model performance
+7. Predict diseases based on input symptoms
+
+## 📈 Results
+The trained model predicts the most probable disease based on patient symptoms with good accuracy and performance.
+
+## 📁 Project Structure
+
+```
+CodeAlpha_DiseasePredictionModel/
+│── dataset/
+│── notebook.ipynb
+│── main.py
+│── requirements.txt
+│── README.md
+```
+
+## ▶️ How to Run
+
+1. Clone the repository
+
+```bash
+git clone https://github.com/YourUsername/CodeAlpha_DiseasePredictionModel.git
+```
+
+2. Install the required libraries
+
+```bash
+pip install -r requirements.txt
+```
+
+3. Run the project
+
+```bash
+python main.py
+```
+
+## 📌 Future Improvements
+- Predict multiple diseases simultaneously
+- Build a web application using Flask or Streamlit
+- Improve accuracy using Deep Learning
+- Add real-time patient data input
+
+## 👨‍💻 Author
+
+**Ajinkya Hitesh Lade**
+
+Machine Learning Intern at CodeAlpha
+
+## 📜 License
+
+This project is developed for educational purposes as part of the CodeAlpha Machine Learning Internship.
